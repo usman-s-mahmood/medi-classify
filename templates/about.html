@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="max-w-4xl mx-auto px-4 py-16">
+    <div class="text-center mb-16">
+        <h1 class="text-4xl font-bold text-gray-900 mb-4">About The Project</h1>
+        <p class="text-lg text-gray-600">
+            A rigorous academic study exploring the efficacy of NLP models in medical diagnosis.
+        </p>
+    </div>
+
+    <div class="space-y-12">
+        <div class="flex gap-6">
+            <div class="flex flex-col items-center">
+                <div class="w-10 h-10 rounded-full bg-indigo-600 text-white flex items-center justify-center font-bold">1</div>
+                <div class="h-full w-0.5 bg-gray-200 mt-2"></div>
+            </div>
+            <div>
+                <h3 class="text-xl font-bold text-gray-900">Data Preprocessing</h3>
+                <p class="text-gray-600 mt-2">Using the Kaggle Healthcare dataset, we performed text cleaning, tokenization, and handled class imbalance using SMOTE and weighted loss strategies.</p>
+            </div>
+        </div>
+
+        <div class="flex gap-6">
+            <div class="flex flex-col items-center">
+                <div class="w-10 h-10 rounded-full bg-purple-600 text-white flex items-center justify-center font-bold">2</div>
+                <div class="h-full w-0.5 bg-gray-200 mt-2"></div>
+            </div>
+            <div>
+                <h3 class="text-xl font-bold text-gray-900">Model Development</h3>
+                <p class="text-gray-600 mt-2">We built two distinct models:
+                    <ul class="list-disc ml-5 mt-1 text-gray-500">
+                        <li><strong>LSTM:</strong> Trained with Word Embeddings (Glove/Keras).</li>
+                        <li><strong>DistilBERT:</strong> Fine-tuned using Hugging Face Transformers.</li>
+                    </ul>
+                </p>
+            </div>
+        </div>
+
+        <div class="flex gap-6">
+            <div class="flex flex-col items-center">
+                <div class="w-10 h-10 rounded-full bg-green-600 text-white flex items-center justify-center font-bold">3</div>
+            </div>
+            <div>
+                <h3 class="text-xl font-bold text-gray-900">Comparative Analysis</h3>
+                <p class="text-gray-600 mt-2">The final results showed DistilBERT achieving <strong>91% accuracy</strong> compared to LSTM's <strong>82%</strong>, highlighting the power of Attention mechanisms.</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

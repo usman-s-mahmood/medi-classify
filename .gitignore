@@ -1,0 +1,8 @@
+virt/
+venv/
+.vscode/
+.vs/
+misc/
+
+
+*.env

@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="bg-gray-900 text-white py-20">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+        <h1 class="text-4xl font-bold mb-4">Technical Analysis</h1>
+        <p class="text-gray-400">Deep dive into model metrics and performance.</p>
+    </div>
+</section>
+
+<div class="max-w-7xl mx-auto px-4 py-16 grid md:grid-cols-2 gap-10">
+    <div class="bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
+        <h3 class="text-lg font-semibold text-gray-700 mb-4 flex items-center gap-2">
+            <i class="bi bi-graph-up text-indigo-600"></i> Macro F1-Score
+        </h3>
+        <div class="h-64 bg-gray-50 rounded-xl flex items-center justify-center border border-dashed border-gray-300">
+            <span class="text-gray-400">Insert Plotly Graph Here</span>
+        </div>
+        <p class="mt-4 text-sm text-gray-500">Comparison of F1 scores across 10 disease classes.</p>
+    </div>
+
+    <div class="bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
+        <h3 class="text-lg font-semibold text-gray-700 mb-4 flex items-center gap-2">
+            <i class="bi bi-lightning-charge text-yellow-500"></i> Inference Speed
+        </h3>
+        <div class="h-64 bg-gray-50 rounded-xl flex items-center justify-center border border-dashed border-gray-300">
+             <span class="text-gray-400">Insert Speed Chart Here</span>
+        </div>
+        <p class="mt-4 text-sm text-gray-500">Time taken per prediction (ms).</p>
+    </div>
+</div>
+{% endblock %}

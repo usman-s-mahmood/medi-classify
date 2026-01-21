@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="relative bg-white overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-20 pb-16 text-center">
+        <div class="inline-block px-4 py-1.5 rounded-full bg-indigo-50 text-indigo-700 font-semibold text-sm mb-6 border border-indigo-100">
+            NLP Project - Inshrah Alam (L1F22BSCS0384)
+        </div>
+        <h1 class="text-5xl md:text-6xl font-extrabold text-gray-900 tracking-tight mb-6">
+            Comparing <span class="gradient-text">LSTM vs BERT</span> <br> for Disease Prediction
+        </h1>
+        <p class="mt-4 max-w-2xl mx-auto text-xl text-gray-500">
+            A comprehensive study leveraging Kaggle's Healthcare dataset to evaluate Traditional RNNs against Modern Transformers.
+        </p>
+        <div class="mt-8 flex justify-center gap-4">
+            <a href="/chat" class="px-8 py-3 bg-indigo-600 text-white rounded-lg font-semibold hover:bg-indigo-700 transition shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+                Try the Demo
+            </a>
+            <a href="/features" class="px-8 py-3 bg-white text-gray-700 border border-gray-300 rounded-lg font-semibold hover:bg-gray-50 transition">
+                View Analysis
+            </a>
+        </div>
+    </div>
+</section>
+
+<section class="py-16 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4">
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition duration-300 group">
+                <div class="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center text-blue-600 mb-6 group-hover:scale-110 transition">
+                    <i class="bi bi-cpu-fill text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 mb-2">Deep Learning Core</h3>
+                <p class="text-gray-600">Implemented dual architectures: a lightweight LSTM and a robust DistilBERT transformer for comparative analysis.</p>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition duration-300 group">
+                <div class="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center text-green-600 mb-6 group-hover:scale-110 transition">
+                    <i class="bi bi-bar-chart-fill text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 mb-2">Advanced Metrics</h3>
+                <p class="text-gray-600">Evaluated using Macro F1-Scores, Confusion Matrices, and Training Loss curves to ensure clinical reliability.</p>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition duration-300 group">
+                <div class="w-12 h-12 bg-purple-100 rounded-xl flex items-center justify-center text-purple-600 mb-6 group-hover:scale-110 transition">
+                    <i class="bi bi-chat-dots-fill text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 mb-2">Interactive AI</h3>
+                <p class="text-gray-600">Includes "Dr. AI", a context-aware chatbot powered by LLMs to answer queries about the project findings.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-16 bg-white">
+    <div class="max-w-5xl mx-auto px-4 text-center">
+        <h2 class="text-3xl font-bold text-gray-900 mb-8">Project Demo & Walkthrough</h2>
+        
+        <div class="rounded-xl overflow-hidden shadow-2xl border border-gray-200">
+            <video id="player" playsinline controls data-poster="https://via.placeholder.com/1280x720.png?text=Project+Demo+Thumbnail">
+                <source src="/static/intro.mp4" type="video/mp4" />
+            </video>
+        </div>
+        <p class="mt-4 text-sm text-gray-500">
+            Note: This is a placeholder video. Place your file in <code>static/video.mp4</code> and update the source tag.
+        </p>
+    </div>
+</section>
+{% endblock %}
